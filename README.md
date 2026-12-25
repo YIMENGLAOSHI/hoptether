@@ -1,5 +1,7 @@
 # HopTether 跳跃-系留耦合验证
 
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 > 状态：**RUNNING（零硬件阶段完成，外协等待机时）** ｜ 启动：2026-12-22
 > 来源：[`garden-feasibility/scouting`](https://github.com/YIMENGLAOSHI/garden-feasibility) 编号 01 · R3 原生建造 · G2 集成缺口
 > 纪律：全部结论标【假设】/证据级；失败也发布；不申请专利、不持权益。
